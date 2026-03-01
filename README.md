@@ -26,11 +26,9 @@ I'm a passionate Mobile App Developer with a strong focus on building high-perfo
 
 ### 📈 My GitHub Stats:
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=yehiaaa70&show_icons=true&theme=radical" alt="Ahmad's GitHub Stats" />
-  <br>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yehiaaa70&layout=compact&theme=radical" alt="Top Languages" />
-</p>
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yehiaaa70&show_icons=true&theme=radical)](https://github.com/yehiaaa70)
+
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yehiaaa70&layout=compact&theme=radical)](https://github.com/yehiaaa70)
 
 ### 📫 How to reach me:
 * **Portfolio/Website:** [ahmad-yehia-dev.web.app](https://ahmad-yehia-dev.web.app)
