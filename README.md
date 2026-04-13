@@ -1,28 +1,56 @@
 # Hey, I'm Ahmad Yehia 👋
 
-Flutter Developer building scalable mobile apps with clean architecture, smooth UX, and offline-first capabilities.
+Flutter Developer building scalable mobile apps with clean architecture and real-world performance in mind.
 
-- 📱 Flutter & Dart
-- 🧱 Clean Architecture, BLoC/Cubit
-- 🔄 Offline sync, local storage, REST APIs
-- ☕ Turning coffee into mobile apps
+---
 
-## Featured Projects
-### Project One
-A short description of the problem solved and the value delivered.  
-**Stack:** Flutter, Firebase, BLoC
+## 👨‍💻 About Me
 
-### Project Two
-A short description focused on user impact and technical quality.  
-**Stack:** Flutter, Hive, Sqflite
+- 📱 I build cross-platform apps using Flutter
+- 🧱 I care about clean architecture and maintainable code
+- ⚡ I prefer fast, smooth, and bug-free experiences (in theory)
+- ☕ I turn coffee into features… and sometimes bugs
 
-### Project Three
-A short description showing scalability, UX, or performance work.  
-**Stack:** Flutter, REST API, Clean Architecture
+---
 
-## Connect with me
-- Portfolio: [ahmad-yehia-dev.web.app](https://ahmad-yehia-dev.web.app)
-- LinkedIn: [Ahmad Yehia](https://www.linkedin.com)
+## 🛠️ Tech Stack
+
+- Flutter & Dart
+- BLoC / Cubit
+- REST APIs
+- Local Storage (Hive / Sqflite)
+- Git & GitHub
+
+---
+
+## 🚀 What I'm working on
+
+- Building real-world Flutter apps
+- Improving app performance and scalability
+- Learning more about system design (one bug at a time)
+
+---
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yehiaaa70&show_icons=true)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=yehiaaa70&layout=compact)
+
+---
+
+## 🌐 Connect with me
+
+- Portfolio: https://ahmad-yehia-dev.web.app
+- LinkedIn: https://linkedin.com/in/your-link
 - Email: ahmad75yehia@gmail.com
 
-> I write clean code and occasionally clean up the bugs I wrote yesterday.
+---
+
+## 🧠 Fun Fact
+
+I don’t always fix bugs…  
+but when I do, I don’t know how they disappeared.
+
+---
+
+> "It works on my machine" is a personality trait at this point 😄
