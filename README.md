@@ -1,42 +1,46 @@
-# Hi there, I'm Ahmad Yehia 👋
+# Hey, I'm Ahmad Yehia 👋
 
-**Mobile App Developer | Flutter & Android Specialist**
+**Flutter Developer** focused on building scalable, high-performance mobile apps with clean architecture and smooth UX.
 
-I'm a passionate Mobile App Developer with a strong focus on building high-performance, scalable applications. I am dedicated to writing clean, maintainable code and crafting seamless user experiences.
+- 📱 Building cross-platform apps with **Flutter**
+- 🧱 Interested in **Clean Architecture**, **BLoC/Cubit**, and offline-first apps
+- 🚀 I care about code quality, maintainability, and products that actually feel good to use
+- ☕ I fix bugs professionally and create them recreationally
 
-### 🚀 What I'm currently up to:
-* 🏢 Working as a **Flutter Developer at Dom App** (Since June 2025).
-* 💡 Continuously refining my skills in **Clean Architecture** and advanced state management techniques to build highly scalable apps.
-* 🏗️ Developing robust, offline-capable applications (like the RDAPP platforms) with seamless data synchronization.
+## Tech I work with
+![Flutter](https://img.shields.io/badge/Flutter-Expert-blue?logo=flutter)
+![Dart](https://img.shields.io/badge/Dart-Strong-blue?logo=dart)
+![Firebase](https://img.shields.io/badge/Firebase-Backend-orange?logo=firebase)
+![SQLite](https://img.shields.io/badge/SQLite-Offline%20Storage-003B57?logo=sqlite)
+![Git](https://img.shields.io/badge/Git-Version%20Control-F05032?logo=git&logoColor=white)
 
-### 🛠️ Tech Stack & Tools:
+## What I'm focused on
+- Building robust Flutter apps with clean, testable architecture
+- Offline-first experiences with local caching and sync
+- Writing maintainable code that survives feature creep
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white" alt="Flutter" />
-  <img src="https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
-  <img src="https://img.shields.io/badge/Android-%233DDC84.svg?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
-  <img src="https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase" alt="Firebase" />
-  <img src="https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
-  <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-</p>
+## Featured Projects
+### 1) Project Name
+Short sentence: what it does, who it helps, and why it matters.  
+**Stack:** Flutter, Firebase, BLoC, REST API
 
-* **Architecture & State Management:** Clean Architecture, BLoC / Cubit
-* **Databases:** Hive (Offline storage), Sqflite
-* **APIs:** RESTful APIs integration
+### 2) Project Name
+Short sentence: highlight impact or interesting engineering challenge.  
+**Stack:** Flutter, Hive, Sqflite
 
-### 📈 My GitHub Stats:
+### 3) Project Name
+Short sentence: explain product value, not just tech.  
+**Stack:** Flutter, Clean Architecture
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yehiaaa70&show_icons=true&theme=radical)](https://github.com/yehiaaa70)
+## GitHub Stats
+<!-- Keep only if they look good -->
+![GitHub Stats](YOUR_STATS_LINK)
+![Top Languages](YOUR_LANGS_LINK)
 
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yehiaaa70&layout=compact&theme=radical)](https://github.com/yehiaaa70)
+## Find me here
+- 🌐 Portfolio: [ahmad-yehia-dev.web.app](https://ahmad-yehia-dev.web.app)
+- 💼 LinkedIn: [Ahmad Yehia](https://www.linkedin.com)
+- 📫 Email: ahmad75yehia@gmail.com
 
-### 📫 How to reach me:
-* **Portfolio/Website:** [ahmad-yehia-dev.web.app](https://ahmad-yehia-dev.web.app)
-* **LinkedIn:** [Ahmad Yehia](https://www.linkedin.com/in/ahmad-yehia-07a05y1998k/)
-* **Email:** [ahmad75yehia@gmail.com](mailto:ahmad75yehia@gmail.com)
-
-<br>
-
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=yehiaaa70&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
-</p>
+---
+> “It works on my machine” is not a deployment strategy.
